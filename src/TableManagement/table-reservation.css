@@ -1,0 +1,242 @@
+:root {
+
+  --tmq-modal-reservation-fs-2xs: clamp(0.70rem, 0.28vw, 0.84rem);
+  --tmq-modal-reservation-fs-xs: clamp(0.78rem, 0.35vw, 0.99rem);
+  --tmq-modal-reservation-fs-sm: clamp(1rem, 0.42vw, 1.2rem);
+  --tmq-modal-reservation-fs-xxl: clamp(1rem, 0.6vw, 1.5rem);
+
+  --tqm-tb-scale: 1;
+
+}
+
+/* Big-screen boosts for 1080p+ and 1440p+/4K TVs */
+@media (min-width: 1920px) {
+  :root {
+    --tmq-modal-reservation-scale: 1.12;
+    --tqm-tb-scale: 1.12;
+  }
+}
+
+@media (min-width: 2560px) {
+  :root {
+    --tmq-modal-reservation-scale: 1.22;
+
+  }
+}
+
+@media (min-width: 1920px) and (max-width: 3250px) {
+  :root {
+    --tmq-modal-reservation-scale: 1.12;
+    --tmq-modal-reservation-fs-sm: clamp(0.8rem, 1.2vw, 1rem);
+    --tmq-modal-reservation-fs-xs: clamp(0.78rem, 1vw, 1.1rem);
+
+  }
+}
+
+@media (min-width: 3251px) {
+  :root {
+    --tmq-modal-reservation-scale: 1.22;
+    --tmq-modal-reservation-fs-xs: clamp(0.78rem, 1vw, 1.6rem);
+    --tmq-modal-reservation-fs-sm: clamp(0.88rem, 1.4vw, 1.8rem);
+  }
+}
+
+
+
+
+
+.reservation-modal-tmq .modal-title {
+  font-size: calc(var(--tmq-modal-reservation-fs-sm) * var(--tmq-footer-scale));
+
+}
+
+.reservation-modal-tmq .modal-header {
+  padding: calc(clamp(.5rem, 2vw, 1.2rem) + 1px);
+}
+
+.reservation-modal-tmq .modal-content {
+  border: none;
+}
+
+.reservation-modal-tmq .modal-content {
+  border: none;
+  height: calc(100vh - 90px); 
+  /* screen ke 90% height */
+  display: flex;
+  flex-direction: column;
+}
+
+.checkin-guest-modal-parent .modal-content{
+  height: unset !important;
+}
+
+.reservation-modal-tmq .client-info-input {
+  box-shadow: unset !important;
+  border-right: unset !important;
+  border-top-right-radius: unset !important;
+  border-bottom-right-radius: unset !important;
+}
+
+.reservation-modal-tmq .cli-btn {
+  border-top-left-radius: unset !important;
+  border-bottom-left-radius: unset !important;
+}
+
+.reservation-modal-tmq .client-info-input:focus {
+  box-shadow: unset !important;
+}
+
+.reservation-modal-tmq .react-datepicker-wrapper {
+  width: 100% !important;
+
+}
+
+.reservation-modal-tmq .modal-gaping-all {
+  /* gap: clamp(.2rem, 0.5vw, 2rem); */
+}
+
+.reservation-modal-tmq .modal-body {
+  flex: 1;
+  /* jitna bacha space le lega */
+  overflow-y: auto;
+  /* sirf andar scroll */
+  padding: calc(clamp(.5rem, 2vw, 1.2rem) + 1px);
+  height: fit-content;
+}
+
+.reservation-modal-tmq .section-box {
+  background: #f9fafc;
+  padding: clamp(.5rem, 2vw, 1.2rem);
+  padding-top: clamp(1rem, 2vw, 4rem);
+  border-radius: calc(clamp(.5rem, 2vw, 1.2rem) + 1px);
+  margin-bottom: calc(clamp(.5rem, 2vw, 2rem) + 1px);
+  border: clamp(.1rem, 2vw, .1rem) solid #e0e0e0;
+  position: relative;
+
+}
+
+.reservation-modal-tmq .section-title {
+  font-size: calc(var(--tmq-modal-reservation-fs-sm) * var(--tmq-footer-scale));
+  margin-bottom: calc(clamp(.5rem, 2vw, 1.2rem) + 1px);
+  color: #333;
+  position: absolute;
+
+  background: #fff;
+
+}
+
+.reservation-modal-tmq .section-title.client-infor {
+  top: -5%;
+}
+
+.reservation-modal-tmq .section-title.reservation-infor {
+  top: -2%;
+}
+
+.reservation-modal-tmq .section-title.check-in {
+  top: -6%;
+}
+
+.reservation-modal-tmq .close-btn {
+  border: none;
+  font-size: 18px;
+  background: transparent;
+}
+
+.reservation-modal-tmq .form-control,
+.css-13cymwt-control {
+  border-radius: calc(clamp(.1rem, 2vw, .2rem) + .2rem);
+}
+.reservation-modal-tmq .form-control,.reservation-modal-tmq button,.reservation-modal-tmq label  {
+  font-size: calc(var(--tmq-modal-reservation-fs-xs) * var(--tmq-footer-scale)) !important; ;
+}
+/* .reservation-modal-tmq .react-datepicker__header{
+  font-size: calc(var(--tmq-modal-reservation-fs-xs) * var(--tmq-footer-scale)) !important; ;
+}
+.reservation-modal-tmq .react-datepicker__current-month{
+  font-size: calc(var(--tmq-modal-reservation-fs-xs) * var(--tmq-footer-scale)) !important; ;
+}
+.reservation-modal-tmq .react-datepicker__day-names{
+  font-size: calc(var(--tmq-modal-reservation-fs-xs) * var(--tmq-footer-scale)) !important; ;
+}
+.reservation-modal-tmq .react-datepicker__day-name{
+  font-size: calc(var(--tmq-modal-reservation-fs-xs) * var(--tmq-footer-scale)) !important; ;
+} */
+.reservation-modal-tmq .form-control::placeholder  {
+  font-size: calc(var(--tmq-modal-reservation-fs-xs) * var(--tmq-footer-scale)) !important; ;
+}
+.reservation-modal-tmq .guest-detail-box {
+  font-size: calc(var(--tmq-modal-reservation-fs-sm) * var(--tmq-footer-scale)) !important; ;
+}
+.reservation-modal-tmq .checkin-guest-modal {
+  margin-top: calc(clamp(.5rem, 2vw, 1.2rem) + 1px);
+}
+.reservation-modal-tmq .checkin-guest-modal label {
+  font-size: calc(var(--tmq-modal-reservation-fs-sm) * var(--tmq-footer-scale)) !important; ;
+}
+.reservation-modal-tmq .checkin-guest-modal input {
+  font-size: calc(var(--tmq-modal-reservation-fs-sm) * var(--tmq-footer-scale)) !important; ;
+
+}
+.reservation-modal-tmq .checkin-guest-modal input::placeholder {
+  font-size: calc(var(--tmq-modal-reservation-fs-sm) * var(--tmq-footer-scale)) !important; ;
+}
+.reservation-modal-tmq .css-13cymwt-control ,.reservation-modal-tmq .css-1nmdiq5-menu  {
+  font-size: calc(var(--tmq-modal-reservation-fs-xs) * var(--tmq-footer-scale)) !important; ;
+}
+.reservation-modal-tmq .css-13cymwt-control:active {
+  font-size: calc(var(--tmq-modal-reservation-fs-xs) * var(--tmq-footer-scale)) !important; ;
+}
+.reservation-modal-tmq .css-13cymwt-control input,.reservation-modal-tmq .css-1nmdiq5-menu input::placeholder {
+  font-size: calc(var(--tmq-modal-reservation-fs-xs) * var(--tmq-footer-scale)) !important; ;
+}
+.reservation-modal-tmq .css-19bb58m,.reservation-modal-tmq .css-19bb58m:active{
+  font-size: calc(var(--tmq-modal-reservation-fs-xs) * var(--tmq-footer-scale)) !important; ;
+}
+.reservation-modal-tmq .css-19bb58m input:focus{
+  font-size: calc(var(--tmq-modal-reservation-fs-xs) * var(--tmq-footer-scale)) !important; ;
+}
+.reservation-modal-tmq .css-t3ipsp-control{
+  font-size: calc(var(--tmq-modal-reservation-fs-xs) * var(--tmq-footer-scale)) !important; ;
+}
+.reservation-modal-tmq .form-check-input{
+  width: calc(clamp(.1rem, 1vw, 2rem) * var(--tmq-footer-scale)); ;
+  height: calc(clamp(.1rem, 1vw, 2rem) * var(--tmq-footer-scale)); ;;
+}
+.reservation-modal-tmq .res-check-in{
+  gap: calc(clamp(.1rem, 1vw, 2rem) * var(--tmq-footer-scale)); ;
+  /* padding: calc(clamp(.1rem, 1vw, 2rem) * var(--tmq-footer-scale)); ; */
+  border-radius: calc(clamp(.1rem, 1vw, 2rem) * var(--tmq-footer-scale)); ;
+}
+.reservation-modal-tmq .res-check-in .form-check-label{
+  margin-bottom: calc(clamp(-.2rem, 1vw, -1.8rem) * var(--tmq-footer-scale)); ;
+}
+/* .reservation-modal-tmq .form-control  {
+  font-size: calc(var(--tmq-modal-reservation-fs-xs) * var(--tmq-footer-scale)); ;
+} */
+
+.reservation-modal-tmq button.btn-success {
+  border-radius: calc(clamp(.1rem, 2vw, .2rem) + .2rem);
+  font-weight: 600;
+}
+.reservation-modal-tmq button {
+background-color: #198754 !important;
+border-radius: calc(clamp(.1rem, 2vw, .2rem) + .2rem);
+font-weight: 600;
+}
+.reservation-modal-tmq button.secondary-btnn {
+background-color: #6c757d !important;
+}
+
+
+@media (min-width: 2700px) {
+  .reservation-modal-tmq .modal-xl {
+    max-width: 2500px;
+  }
+  .checkin-guest-modal-parent  .modal-lg {
+    max-width: 1600px;
+  }
+  .reservation-modal-tmq .modal-content {
+     height: calc(100vh - 400px); 
+  }
+}
